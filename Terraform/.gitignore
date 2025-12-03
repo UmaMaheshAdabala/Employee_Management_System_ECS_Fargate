@@ -1,3 +1,5 @@
 .terraform/
 *.tfstate
-*.tfstate.backupgit status
+*.tfstate.backup
+.terraform.lock.hcl
+*.tfstate.*
